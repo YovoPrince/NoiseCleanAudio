@@ -1,0 +1,216 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0b0f1a;
+overflow:hidden;
+position:relative;align-items: 
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:flex-start;
+color:white;
+  scroll-behavior: smooth;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto; /* allow vertical scroll */
+    background: #111; /* optional dark background */
+    color: white;
+    font-family: sans-serif;
+}
+
+.ad-top, .ad-middle, .ad-footer {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.container {
+    max-width: 900px; /* limits width on laptops and desktops */
+    margin: 20px auto; /* centers the container */
+    padding: 20px;     /* spacing inside the container */
+}
+
+.logo {
+    max-width: 300px; /* Adjust size as needed */
+    width: 80%;
+    height: auto;
+    margin-left: 20px;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+width:2px;
+height:2px;
+opacity:0.8;
+animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle{
+0%,100%{opacity:0.8;}
+50%{opacity:0.2;}
+}
+
+header{
+
+width:100%;
+text-align:center;
+padding:20px;
+font-size:22px;
+
+}
+
+main{
+
+width:90%;
+max-width:420px;
+
+display:flex;
+flex-direction:column;
+
+gap:20px;
+
+}
+
+section{
+
+background:rgba(255,255,255,0.05);
+
+padding:20px;
+
+border-radius:12px;
+
+text-align:center;
+
+}
+
+button{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:8px;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+
+/* Pulsing animation for active buttons */
+button.active{
+animation: pulse 1s infinite;
+box-shadow: 0 0 20px rgba(0,255,255,0.7);
+}
+
+@keyframes pulse{
+0%{
+transform: scale(1);
+box-shadow:0 0 10px rgba(0,255,255,0.5);
+}
+50%{
+transform: scale(1.05);
+box-shadow:0 0 25px rgba(0,255,255,0.9);
+}
+100%{
+transform: scale(1);
+box-shadow:0 0 10px rgba(0,255,255,0.5);
+}
+}
+
+#recordButton{
+
+background:#00c3ff;
+
+color:white;
+
+}
+
+#cleanButton{
+
+background:#28d17c;
+
+color:white;
+
+}
+
+#recordStatus{
+
+margin-top:10px;
+
+font-size:14px;
+
+}
+
+.preview {
+    max-height: 70vh; /* fills 70% of viewport height */
+    overflow-y: auto; /* allows scrolling on smaller screens */
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+audio{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+section{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(8px);
+border-radius:12px;
+padding:20px;
+text-align:center;
+box-shadow:0 0 15px rgba(0,255,255,0.3);
+transition:0.3s;
+}
+
+section:hover{
+box-shadow:0 0 25px rgba(0,255,255,0.6);
+}
+
+/* Hide default file input */
+#fileInput{
+  display:none;
+}
+
+/* Custom file button */
+.custom-file-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4b6ef6;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: background 0.3s;
+}
+.custom-file-btn:hover {
+    background-color: #3a54d
+}
+
+@media (max-width: 768px){
+    .logo { max-width: 150px; width: 70%; }
+}
+
+@media (min-width: 1200px){
+    .logo { max-width: 250px; width: 60%; }
+}
